@@ -111,8 +111,8 @@ jobs:
           build-args: |
             target=fiap-x-notifications
           tags: |
-            gm50x/fiap-x-notifications:latest
-            gm50x/fiap-x-notifications:v${{ github.run_number }}
+            thallisandre439/fiap-x-notifications:latest
+            thallisandre439/fiap-x-notifications:v${{ github.run_number }}
   deploy:
     name: 'Deploy Application'
     runs-on: ubuntu-latest
