@@ -17,7 +17,7 @@ spec:
       automountServiceAccountToken: false
       containers:
         - name: fiap-x-notifications-app
-          image: gm50x/fiap-x-notifications:latest
+          image: thallisandre439/fiap-x-notifications:latest
           imagePullPolicy: Always
           envFrom:
             - secretRef:
